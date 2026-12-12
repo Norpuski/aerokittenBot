@@ -1,0 +1,24 @@
+{
+    "MOD_1": "\n-# jos haluat puhua kanssani, olen kanavalla <#1495777836269834340>",
+    "MOD_2": "\n-# jos haluat nähdä vapaiden paikkojen määrän palvelimella, käytä komentoa `/history`",
+    "MOD_3": "\n-# olen botti, jonka on kehittänyt <@507816376795267072>, jos löydät bugeja tai sinulla on ehdotuksia voit puhua hänelle",
+    "MOD_4": "\n-# kaikkien botin viestien kääntäminen vaatii aikaa, mutta jos haluat auttaa, sinä voit auttaa minua kääntämisessä, tätä varten ota yhteyttä  <@507816376795267072>",
+    "MOD_5": "\n-# hei,kelpuutan nyt "/" komentoja. voit kokeilla komentoa `/status` nähdäksesi palvelimen tilan",
+    "MOD_6": "\n-# kääntänyt <@Cafenux>",
+    "status_message_server_full": "palvelimen tila: {0}/{1} pelaaja(a), {2} pelaaja(a) jonottaa",
+    "status_message_server_not_full": "palvelimen tila: {0}/{1} pelaaja(a), {2} vapaa(ta) paikka(a)",
+    "status_message_server_error": "virhe palvelimen tilaa haettaessa, palvelin saattaa olla poissa päältä",
+    "history_message":"tässä on tämän päivän numero pelaajista",
+    "dashboard_queue_title":  "JONO",
+    "dashboard_players":      "PELAAJAA",
+    "dashboard_online":       "PAIKALLA",
+    "dashboard_waiting":      "ODOTTAA",
+    "dashboard_updated_at":   "PÄIVITETTY",
+    "dashboard_graph_title":  "HISTORIA — PELAAJA SUHDE",
+    "dashboard_curve_total":  "YHTEENSÄ",
+    "dashboard_curve_online": "PAIKALLA",
+    "dashboard_curve_wait":   "ODOTTAA",
+    "dashboard_now":          "NYT",
+    "dashboard_unknown_date": "-- / -- / ----"
+
+}
